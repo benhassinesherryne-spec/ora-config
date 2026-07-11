@@ -1,0 +1,9 @@
+{
+  "redirectLinks": {
+    "ios": "https://apps.apple.com/app/ora-souverainete-temporelle/id6475765660",
+    "android": "https://play.google.com/store/apps/details?id=com.ora.app"
+  },
+  "isAndroidLive": false,
+  "isIosLive": true,
+  "maintenanceMode": false
+}
